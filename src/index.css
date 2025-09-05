@@ -1,0 +1,26 @@
+section{
+  display: flex;
+}
+
+.cat-card{
+  /* overflow: hidden; */
+  height: 400px;
+  width:300px;
+    margin: 10px;
+    /* background-color: bisque; */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border-radius: 15px;
+    box-shadow: 0px 0px 5px rgb(52, 50, 50);
+}
+.cat-card > img{
+  border-radius:5px ;
+  width:250px;
+  height:200px;
+}
+.cat-card >h1{
+  font-weight: 700;
+  font-size: 30px;
+}
